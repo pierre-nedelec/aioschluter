@@ -138,7 +138,7 @@ class SchluterApi:
             params=params,
             json={
                 "ManualTemperature": adjusted_temp,
-                "RegulationMode": 3,
+                "RegulationMode": 2,
                 "VacationEnabled": False,
             },
         ) as resp:
